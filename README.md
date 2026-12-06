@@ -1,13 +1,29 @@
-<h1 align="center">Hi, I'm Mauricio</h1>
-Java Backend Developer focused on building REST APIs and backend applications using Spring Boot.
+# Hi, I'm Mauricio
 
+Java Backend Developer focused on building REST APIs and backend applications with Java and Spring Boot.
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> </p>
+### Technologies & Tools
 
-<h3 align="left">Contact</h3>
 <p align="left">
-<a href="https://twitter.com/mauricioferd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="mauricioferd" height="30" width="40" /></a>
+  <a href="https://www.java.com/">
+    <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java"/>
+  </a>
+  <a href="https://spring.io/projects/spring-boot">
+    <img src="https://skillicons.dev/icons?i=spring" height="40" alt="Spring Boot"/>
+  </a>
+  <a href="https://www.mysql.com/">
+    <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL"/>
+  </a>
+  <a href="https://git-scm.com/">
+    <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git"/>
+  </a>
 </p>
 
-email: mauriciofmail@gmail.com
+### Featured Projects
+
+- [Java One For All](https://github.com/mauricio-fm/java-one-for-all)
+
+### Contact
+
+- Email: mauriciofmail@gmail.com
+- X: [@mauricioferd](https://twitter.com/mauricioferd)
