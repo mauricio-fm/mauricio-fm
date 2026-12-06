@@ -4,20 +4,11 @@ Java Backend Developer focused on building REST APIs and backend applications wi
 
 ### Technologies & Tools
 
-<p align="left">
-  <a href="https://www.java.com/">
-    <img src="https://skillicons.dev/icons?i=java" height="40" alt="Java"/>
-  </a>
-  <a href="https://spring.io/projects/spring-boot">
-    <img src="https://skillicons.dev/icons?i=spring" height="40" alt="Spring Boot"/>
-  </a>
-  <a href="https://www.mysql.com/">
-    <img src="https://skillicons.dev/icons?i=mysql" height="40" alt="MySQL"/>
-  </a>
-  <a href="https://git-scm.com/">
-    <img src="https://skillicons.dev/icons?i=git" height="40" alt="Git"/>
-  </a>
-</p>
+- Java
+- Spring Boot
+- MySQL
+- Spring Data
+- Git & GitHub
 
 ### Featured Projects
 
@@ -27,3 +18,4 @@ Java Backend Developer focused on building REST APIs and backend applications wi
 
 - Email: mauriciofmail@gmail.com
 - X: [@mauricioferd](https://twitter.com/mauricioferd)
+- Reddit: [@mauricio-fm](https://www.reddit.com/user/mauricio-fm/)
