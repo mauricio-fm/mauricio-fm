@@ -1,14 +1,17 @@
-# Hi, I'm Mauricio
+# Mauricio Ferreira
+---
 
-Java Backend Developer focused on building REST APIs and backend applications with Java and Spring Boot.
-
+Backend Developer · REST APIs · Java & JavaScript · Spring
+Brazil
+---
+ 
 ### Technologies & Tools
 
-- Java
-- Spring Boot
-- MySQL
-- Spring Data
-- Git & GitHub
+<h3>Backend</h3>
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,spring,mysql,git,github,docker" />
+</p>
 
 ### Featured Projects
 
