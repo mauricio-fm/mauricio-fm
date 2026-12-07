@@ -1,8 +1,6 @@
 # Mauricio Ferreira
 
 Backend Developer · REST APIs · Java & JavaScript · Spring
-Brazil
----
  
 ### Technologies & Tools
 
