@@ -7,7 +7,7 @@ Backend Developer · REST APIs · Java & JavaScript · Spring
 <h3>Backend</h3>
 
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=java,ts,spring,mysql,git,github,docker" />
+  <img src="https://skillicons.dev/icons?i=java,spring,mysql,git,github,docker" />
 </p>
 
 ### Featured Projects
