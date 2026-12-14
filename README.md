@@ -13,7 +13,8 @@ Backend Developer · REST APIs · Java & JavaScript · Spring
 ### Featured Projects
 
 - [Java One For All](https://github.com/mauricio-fm/java-one-for-all)
-
+- [Calculator Equation second Degree](https://github.com/mauricio-fm/calculator-equation-second-degree)
+  
 ### Contact
 
 - Email: mauriciofmail@gmail.com
