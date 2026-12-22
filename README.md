@@ -1,4 +1,4 @@
-<h1 align="center">Hello, I'm Mauricio Ferreira</h1>
+## Hello, I'm Mauricio Ferreira
 
 I'm a backend developer focused on creating REST APIs with Java and Spring Boot.
 
